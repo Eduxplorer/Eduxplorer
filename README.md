@@ -1,7 +1,7 @@
 # Eduardo dos Santos Silva
 ### Desenvolvedor de Software | Web, Mobile & Desktop
 
-Estudante de Desenvolvimento de Sistemas focado na resolução de problemas através de tecnologia. Possuo uma formação híbrida, combinando a agilidade do ecossistema **JavaScript** com a robustez e estrutura da plataforma **.NET (C#)**.
+Desenvolvedor de Sistemas Full Stack focado na resolução de problemas através de tecnologia. Possuo uma formação híbrida, combinando a agilidade do ecossistema **JavaScript** com a robustez e estrutura da plataforma **.NET (C#)**.
 
 ## 🛠 Arsenal Tecnológico
 
