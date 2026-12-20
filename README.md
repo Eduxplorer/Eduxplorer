@@ -18,7 +18,7 @@ Minha stack é versátil para atender diferentes contextos de desenvolvimento:
 * **Aplicações .NET:** ASP.NET MVC (Razor Pages), WPF (Desktop).
 
 ### 🗄️ Banco de Dados
-* **Relacional:** SQL Server, MySQL, SQLite.
+* **Relacional:** SQL Server, MySQL, SQLite, PostgreSQL.
 * **NoSQL:** MongoDB, Firebase.
 
 <div align="center">
